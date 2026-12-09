@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Xaut Signal</string>
+    <string name="terminal_brand_title">Xaut Signal 📈🪙</string>
+    <string name="action_tradingview">TradingView</string>
+    <string name="action_refresh_market">Refresh</string>
+    <string name="action_manual_price">Manual Price</string>
+    <string name="action_reset_live">Use Live Feed</string>
+    <string name="action_generate_signal">Generate AI Signal (វិភាគទីផ្សារ)</string>
+    <string name="action_analyzing_signal">កំពុងវិភាគទីផ្សារ (Analyzing…)</string>
+    <string name="action_copy_signal">Copy Signal</string>
+    <string name="action_copied_signal">Copied ✓</string>
+    <string name="action_share_signal">Share</string>
+    <string name="action_upload_chart">Upload MT5 / TradingView Chart</string>
+    <string name="action_change_chart">Change Chart</string>
+    <string name="action_remove_chart">Remove Chart</string>
+    <string name="label_symbol_selector">INSTRUMENT</string>
+    <string name="label_timeframe_selector">TIMEFRAME</string>
+    <string name="label_chart_upload">CHART SCREENSHOT (OPTIONAL)</string>
+    <string name="label_custom_notes">CUSTOM PROMPT / NOTES</string>
+    <string name="hint_custom_notes">e.g. Check liquidity sweep on M15, Exness spread check…</string>
+    <string name="label_signal_output">AI SIGNAL &amp; KHMER ANALYSIS</string>
+    <string name="label_khmer_breakdown">ការវិភាគទីផ្សារលម្អិត (Khmer Breakdown)</string>
+    <string name="empty_signal_title">Institutional Signal Engine Ready</string>
+    <string name="empty_signal_subtitle">Select your symbol &amp; timeframe or attach an MT5 / TradingView chart screenshot, then tap Generate AI Signal (វិភាគទីផ្សារ).</string>
+    <string name="cd_tradingview_link">Open XAUUSD on TradingView</string>
+    <string name="cd_refresh_market">Refresh live market data</string>
+    <string name="cd_chart_preview">Uploaded trading chart screenshot preview</string>
+    <string name="cd_remove_chart">Remove uploaded chart screenshot</string>
+    <string name="cd_copy_signal">Copy signal card</string>
+    <string name="cd_share_signal">Share signal analysis</string>
+    <string name="cd_terminal_hero">Institutional gold liquidity background</string>
+</resources>

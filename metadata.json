@@ -1,0 +1,6 @@
+{
+  "name": "Xaut Signal",
+  "description": "Dark-mode institutional AI trading terminal and Khmer signal engine for Gold (XAUUSD, XAUT), Forex, Crypto, and Oil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
